@@ -1,132 +1,123 @@
-# Customer Churn Analysis Report
+# Bank  Customer Churn Analysis | Power BI Project
 
-![Customer Chrn](https://github.com/user-attachments/assets/d4d6f6be-f074-4496-88c5-52059cf50525)
+![Dashboard Preview](https://github.com/user-attachments/assets/d4d6f6be-f074-4496-88c5-52059cf50525)
 
-In this Power BI report, we perform a detailed analysis of customer churn for a large commercial bank.
+##  Project Overview
+Customer churn is one of the most critical challenges in the banking industry. This project analyzes customer behavior and identifies **key drivers of churn** using Power BI.
 
-This report provides an in-depth analysis of customer churn at a bank, based on the attached dashboard. The analysis identifies key patterns and trends that impact customer retention, with the objective of driving actionable insights to minimize churn and enhance customer satisfaction.
+The goal is to transform raw customer data into **actionable business insights** that help reduce churn and improve customer retention strategies.
 
-- **Overview**
-  
-   - Total Customers: 2037
-   - Churn Status: 100% of customers shown in the dashboard are churned.
-   - The analysis considers multiple dimensions such as gender, activity status, country, credit card ownership, and product preferences to uncover underlying factors contributing to churn.
+---
 
-## Customer Demographics and Behavioral Insights
+##  Business Problem
+The bank was experiencing customer attrition but lacked visibility into:
+- Why customers are leaving  
+- Which segments are most at risk  
+- What actions can reduce churn  
 
-- **Customers by Gender**
-  
-  - Female Customers: 44.08% (~1K customers)
-  - Male Customers: 55.92% (~1K customers)
-  - Churn is relatively balanced across genders, suggesting gender is not a significant determinant of churn.
- 
-- **Customers by Activity Status**
+This project delivers a **data-driven dashboard** to solve these challenges.
 
-  - Inactive Customers: 18.04% (~0.74K customers)
-  - Active Customers: 31.96% (~1.3K customers)
-  - A significant proportion of churn comes from active customers, highlighting a need for deeper engagement strategies and loyalty programs to retain this segment.
-  
-- **Customers by Country**
+---
 
-  - Germany: 20.27% (~413 customers)
-  - France: 39.96% (~814 customers)
-  - Spain: 39.76% (~810 customers)
-  - France and Spain exhibit the highest churn rates, necessitating region-specific customer engagement plans.
-  
+##  Key Insights (Data-Driven)
 
-- **Customers by Credit Card Status**
+###  Customer Demographics
+- Gender distribution is nearly balanced → **Not a key churn driver**
+- Highest churn observed in **Age Group 31–40**
 
-  - Owned: 30.09% (~1K customers)
-  - Not Owned: 69.91% (~1K customers)
-  - A majority of churned customers do not own credit cards, indicating a potential opportunity to promote credit card adoption as part of retention strategies.
+###  Customer Behavior
+- Significant churn from **active customers**
+- Indicates deeper issues like **customer experience or value gap**
 
-- **Customers by Products**
-  
-  - Product 1: 10.98% (lowest churn among products)
-  - Product 4: 69.17% (highest churn)
-  - Product 4 has the highest churn, suggesting it may have limited appeal or requires improvements in value proposition.
+###  Geographic Trends
+- Highest churn in:
+  - 🇫🇷 France (~40%)
+  - 🇪🇸 Spain (~40%)
+- Requires **region-specific strategies**
 
-## Churn Drivers by Key Metrics
+###  Product & Services Insights
+- Customers without credit cards → **higher churn**
+- **Product 4 = Highest churn (~69%)**
+- **Product 1 = Lowest churn (best-performing product)**
 
-- **Age Group**
+###  Financial Patterns
+- High churn in:
+  - Low balance (<20K)
+  - High balance (>120K) → **high-value customers at risk**
+- Credit score **500–700 shows highest churn**
 
-  - Age Group 31–40: Largest customer base with the highest churn rate (~800 customers, ~50% churn rate).
-  - Age Group 21–30: Second-highest churn rate (~500 customers, ~30% churn rate).
-  - Customers in the 31–40 age group appear most vulnerable to churn, potentially due to career or financial life-stage factors. Tailored offerings for this group could mitigate churn.
- 
-- **Credit Scores**
+---
 
-  - Credit Scores 500–700: Most churn observed.
-  - Credit Scores <500 and >700: Lower churn rates.
-  - Moderate credit score customers may face dissatisfaction due to perceived financial limitations or suboptimal banking experiences.
- 
-- **Account Balance**
-  
-  - Balances <20K: High churn.
-  - Balances >120K: Another spike in churn, despite being a high-value segment.
-  - Low-balance customers may need better support, while high-balance churners require personalized relationship management and premium services.
- 
-## Recommendations to Reduce Customer Churn
+##  Tools & Technologies
+- Power BI (Dashboard & Visualization)  
+- DAX (Measures & Calculations)  
+- Data Cleaning & Modeling  
+- Business Analytics  
 
- Based on the insights from the dashboard, here are targeted recommendations to address churn and improve customer retention:
+---
 
-- **Targeted Retention Strategies by Customer Segments**
-  
-   - Age Group 31–40:
-   
-     This group exhibits the highest churn rate. Develop tailored products like family-oriented savings plans, flexible loan options, or mid-career investment opportunities to cater to 
-     their financial needs.
-   
-   - Inactive Customers:
-   
-     Reactivate this group through personalized communication, exclusive offers, or discounts to encourage account usage and engagement.
-   
-- **Product-Specific Improvements**
-  
-   - Product 4:
+##  Key Business Insights
+- Churn is driven by **age, product usage, and engagement**
+- **Mid-career customers (31–40)** are most vulnerable
+- Active users churning signals **experience issues**
+- Certain products directly contribute to churn
+- Loss of high-value customers → **revenue risk**
 
-     Investigate the reasons for high churn by collecting customer feedback. Improve the product's features, pricing, or support. Highlight the value of Product 4 in marketing 
-     campaigns  to change perceptions.
+---
 
-   - Promote Product 1:
+##  Recommendations (Actionable Strategy)
 
-     Since Product 1 has the lowest churn, analyze what makes it successful and apply those elements to other products. Use it as a flagship offering to attract and retain customers.
-  
-- **Region-Specific Approaches**
+###  Segment-Based Retention
+- Target **31–40 age group** with tailored financial products
+- Re-engage inactive customers using campaigns and offers  
 
-   - France and Spain:
-     
-     Focus retention efforts in these regions with customized loyalty programs, improved customer service, and culturally relevant marketing strategies.
+###  Product Optimization
+- Redesign **Product 4**
+- Apply successful features of **Product 1** to other products  
 
-   - Germany:
+###  Regional Strategy
+- Focus on **France & Spain**
+- Improve localized marketing and customer support  
 
-     Even though churn is lower, continue monitoring and strengthening customer relationships to prevent potential increases.
+###  Credit Card Adoption
+- Introduce cashback, rewards, and promotional offers  
+- Increase customer engagement and loyalty  
 
-- **Credit Card Adoption**
+###  Balance-Based Strategy
+- Low balance → financial education & incentives  
+- High balance → premium services & relationship management  
 
-   - Promote credit cards as a retention tool:
-   - Offer introductory benefits like 0% interest for a limited period, cashback, or reward points to non-credit card customers.
-   - Highlight the advantages of owning a credit card to improve customer satisfaction and loyalty.
+---
 
- - **Personalized Engagement for Account Balances**
+##  Impact (Business Value)
+This project helps:
+- Improve **customer retention strategies**
+- Identify **high-risk customer segments**
+- Support **data-driven decision-making**
+- Increase **customer lifetime value (CLV)**
 
-   - Low-Balance Customers (<20K):
-     
-     Offer free financial education programs or tools to help manage their finances better. Provide no-fee accounts or small benefits to encourage savings and loyalty.
+---
 
-   - High-Balance Customers (>120K):
-     
-     Retain this high-value segment with premium services like dedicated relationship managers, exclusive investment opportunities, or customized wealth management plans.
+##  Project Assets
+- Power BI Dashboard  
+- Data Analysis Report  
 
-     By implementing these recommendations, the bank can tackle churn holistically, enhance customer satisfaction, and maintain a strong, loyal customer base.
- 
-     
-  
+---
 
+##  About Me
+Data Analyst skilled in:
+- SQL  
+- Power BI  
+- Data Visualization  
+- Business Analytics  
 
+---
 
+##  Connect With Me
+- LinkedIn: https://www.linkedin.com/in/khurram-naveed-0083851aa/  
+- Portfolio: https://khurramnaveed3233.github.io/Portfolio-/  
 
+---
 
-
-   
- 
+##  Support
+If you found this project useful, consider giving it a ⭐ on GitHub!
