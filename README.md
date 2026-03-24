@@ -113,9 +113,9 @@ Data Analyst skilled in:
 
 ---
 
-##  Connect With Me
-- LinkedIn: https://www.linkedin.com/in/khurram-naveed-0083851aa/  
-- Portfolio: https://khurramnaveed3233.github.io/Portfolio-/  
+## 🔗 Connect With Me
+-  [LinkedIn](https://www.linkedin.com/in/khurram-naveed-0083851aa/)  
+-  [Portfolio](https://khurramnaveed3233.github.io/Portfolio-/)
 
 ---
 
