@@ -1,4 +1,14 @@
-# Bank  Customer Churn Analysis | Power BI Project
+# Bank customer churn in Power BI
+
+Which customer groups have a high exit rate and enough customers to warrant attention? Compare exits with the total customers in each group. A high share of all exits can simply reflect a large customer base.
+
+[Portfolio](https://khurraminsights.github.io/Portfolio-/) · [Project index](https://github.com/khurraminsights/Portfolio-)
+
+## Project files
+
+- [Customers-Churned-Data.pbix](./Customers-Churned-Data.pbix)
+
+Download the PBIX file and open it in Power BI Desktop. Explore the saved report before refreshing. Refreshing may require local data paths.
 
 ![Dashboard Preview](https://github.com/user-attachments/assets/d4d6f6be-f074-4496-88c5-52059cf50525)
 
@@ -115,7 +125,7 @@ Data Analyst skilled in:
 
 ## 🔗 Connect With Me
 -  [LinkedIn](https://www.linkedin.com/in/khurram-naveed-0083851aa/)  
--  [Portfolio](https://khurramnaveed3233.github.io/Portfolio-/)
+-  [Portfolio](https://khurraminsights.github.io/Portfolio-/)
 
 ---
 
