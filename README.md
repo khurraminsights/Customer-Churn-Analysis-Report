@@ -1,133 +1,52 @@
-# Bank customer churn in Power BI
+# Bank Customer Churn Analysis | Power BI
 
-Which customer groups have a high exit rate and enough customers to warrant attention? Compare exits with the total customers in each group. A high share of all exits can simply reflect a large customer base.
+**Business question:** Which customer segments have a high exit rate and a sufficiently large customer base to warrant retention investigation?
 
-[Portfolio](https://khurraminsights.github.io/Portfolio-/) · [Project index](https://github.com/khurraminsights/Portfolio-)
+This independent portfolio project demonstrates interactive customer analysis, business-focused reporting and KPI validation. The report compares patterns across age, geography, product holdings, activity status, account balance and credit score. It is an exploratory analysis, not a validated prediction of customer churn or evidence that a particular intervention reduced it.
 
-## Project files
+[View portfolio](https://khurraminsights.github.io/Portfolio-/) · [GitHub projects](https://github.com/khurraminsights)
 
-- [Customers-Churned-Data.pbix](./Customers-Churned-Data.pbix)
+## Report and tools
 
-Download the PBIX file and open it in Power BI Desktop. Explore the saved report before refreshing. Refreshing may require local data paths.
+- [Download the Power BI Desktop report (.pbix)](./Customers-Churned-Data.pbix)
+- Tools: Power BI Desktop, DAX measures, slicers, segmented visualizations and business analytics.
 
-![Dashboard Preview](https://github.com/user-attachments/assets/d4d6f6be-f074-4496-88c5-52059cf50525)
+![Dashboard preview](https://github.com/user-attachments/assets/d4d6f6be-f074-4496-88c5-52059cf50525)
 
-##  Project Overview
-Customer churn is one of the most critical challenges in the banking industry. This project analyzes customer behavior and identifies **key drivers of churn** using Power BI.
+*Saved report preview. Validate the selected filters, cohort and metric definitions before interpreting any displayed percentages.*
 
-The goal is to transform raw customer data into **actionable business insights** that help reduce churn and improve customer retention strategies.
+## Analytical approach
 
----
+1. Inspect the available customer fields and confirm the reporting grain, exit-status definition and time scope.
+2. Use interactive filters to explore customer and financial characteristics, comparing total customers and exits across segments.
+3. Evaluate both exit count and within-segment rate. Large segments can account for many exits even if their rate is relatively low.
+4. Prioritize hypotheses that have both a meaningful rate and sufficient sample size, rather than treating descriptive differences as causes.
 
-##  Business Problem
-The bank was experiencing customer attrition but lacked visibility into:
-- Why customers are leaving  
-- Which segments are most at risk  
-- What actions can reduce churn  
+### KPI definitions and quality check
 
-This project delivers a **data-driven dashboard** to solve these challenges.
+| Metric | Definition | Decision use |
+| --- | --- | --- |
+| Eligible customers | All eligible customers in the selected segment, regardless of exit status | Denominator and sample size |
+| Exited customers | Eligible customers in that segment recorded as exited | Number of exits |
+| Within-segment churn rate | Segment exits ÷ segment eligible customers | Compare relative risk across segments |
+| Share of exits | Segment exits ÷ all exits across the selected comparison groups | Understand exit composition |
 
----
+The saved country and product doughnut visuals use **No. of Customers** as their value field; the overall gauge and age, credit-score and balance charts separately reference **Churn Rate**. A churned-only slicer on a customer-count visual can therefore show the share of exits by group, not that group's churn rate. Those metrics must not be treated as interchangeable.
 
-##  Key Insights (Data-Driven)
+For illustration only: 40 exits among 200 customers is a 20% churn rate; 30 exits among 60 is a 50% rate. The first segment has more exits, but the second has the higher rate. These are illustrative values, not findings from this dataset.
 
-###  Customer Demographics
-- Gender distribution is nearly balanced → **Not a key churn driver**
-- Highest churn observed in **Age Group 31–40**
+## Reproduce the segment comparison
 
-###  Customer Behavior
-- Significant churn from **active customers**
-- Indicates deeper issues like **customer experience or value gap**
+- Open the saved report in Power BI Desktop before refreshing; refresh may require the original local data connection.
+- Confirm the customer ID, row grain, eligible status labels, and the product field definition. In particular, determine whether the product field is a **count of products held** or an actual product category.
+- Clear the Churn-Status filter to establish the base population. On a separate review page, add the segment, customer count, exited customer count and churn rate. If the source repeats customers, resolve the grain and use an appropriate nonblank distinct customer count rather than blindly counting rows.
+- For the denominator, retain relevant geography, period and segment filters while removing the exit-status selection only. For the numerator, apply the verified exit-status condition.
+- Cross-check at least one segment against its underlying eligible count and exit count before reporting percentages; handle missing values and zero denominators explicitly. Export aggregate comparisons only.
 
-###  Geographic Trends
-- Highest churn in:
-  - 🇫🇷 France (~40%)
-  - 🇪🇸 Spain (~40%)
-- Requires **region-specific strategies**
+The original source table is not included as a separate file in this repository. The exact saved DAX definitions and underlying customer counts have not been independently reconciled, so this README does not assert numerical segment rates, identify specific products as causes, or claim a measured business impact.
 
-###  Product & Services Insights
-- Customers without credit cards → **higher churn**
-- **Product 4 = Highest churn (~69%)**
-- **Product 1 = Lowest churn (best-performing product)**
+## Business use
 
-###  Financial Patterns
-- High churn in:
-  - Low balance (<20K)
-  - High balance (>120K) → **high-value customers at risk**
-- Credit score **500–700 shows highest churn**
+Once the segment comparison is validated, retention teams could investigate groups with higher rates and material exit counts, assess customer feedback, and design controlled tests of targeted retention initiatives. The dashboard supports the analytical questions and review process; it does not establish root causes or the effect of a proposed strategy.
 
----
-
-##  Tools & Technologies
-- Power BI (Dashboard & Visualization)  
-- DAX (Measures & Calculations)  
-- Data Cleaning & Modeling  
-- Business Analytics  
-
----
-
-##  Key Business Insights
-- Churn is driven by **age, product usage, and engagement**
-- **Mid-career customers (31–40)** are most vulnerable
-- Active users churning signals **experience issues**
-- Certain products directly contribute to churn
-- Loss of high-value customers → **revenue risk**
-
----
-
-##  Recommendations (Actionable Strategy)
-
-###  Segment-Based Retention
-- Target **31–40 age group** with tailored financial products
-- Re-engage inactive customers using campaigns and offers  
-
-###  Product Optimization
-- Redesign **Product 4**
-- Apply successful features of **Product 1** to other products  
-
-###  Regional Strategy
-- Focus on **France & Spain**
-- Improve localized marketing and customer support  
-
-###  Credit Card Adoption
-- Introduce cashback, rewards, and promotional offers  
-- Increase customer engagement and loyalty  
-
-###  Balance-Based Strategy
-- Low balance → financial education & incentives  
-- High balance → premium services & relationship management  
-
----
-
-##  Impact (Business Value)
-This project helps:
-- Improve **customer retention strategies**
-- Identify **high-risk customer segments**
-- Support **data-driven decision-making**
-- Increase **customer lifetime value (CLV)**
-
----
-
-##  Project Assets
-- Power BI Dashboard  
-- Data Analysis Report  
-
----
-
-##  About Me
-Data Analyst skilled in:
-- SQL  
-- Power BI  
-- Data Visualization  
-- Business Analytics  
-
----
-
-## 🔗 Connect With Me
--  [LinkedIn](https://www.linkedin.com/in/khurram-naveed-0083851aa/)  
--  [Portfolio](https://khurraminsights.github.io/Portfolio-/)
-
----
-
-##  Support
-If you found this project useful, consider giving it a ⭐ on GitHub!
+**Khurram Naveed** · [LinkedIn](https://www.linkedin.com/in/khurram-naveed-0083851aa/) · [Portfolio](https://khurraminsights.github.io/Portfolio-/)
